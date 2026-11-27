@@ -1,0 +1,10 @@
+{
+  "base_url": "",
+  "api_key": "",
+  "sensors": [
+    {"sensor_id": "temperature-01", "sensor_type": "temperature", "interval_ms": 60, "location": {"lat": 49.8397, "lon": 24.0297}},
+    {"sensor_id": "humidity-01", "sensor_type": "humidity", "interval_ms": 80, "location": {"lat": 49.8410, "lon": 24.0310}},
+    {"sensor_id": "light-01", "sensor_type": "light", "interval_ms": 100, "location": {"lat": 49.8400, "lon": 24.0320}}
+  ],
+  "camera": {"sensor_id": "camera-01", "interval_seconds": 20, "location": {"lat": 49.8420, "lon": 24.0300}}
+}
